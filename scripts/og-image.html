@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- Source for og-image.png (1200x630), the link preview image. Render with headless Chrome:
+     chrome --headless --window-size=1200,630 --screenshot=og-image.png scripts/og-image.html -->
+<html lang="en"><head><meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=block" rel="stylesheet" />
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;overflow:hidden;background:#f8f7f3;color:#10110f;font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased;display:grid;grid-template-rows:92px 1fr 84px}
+.mono{font-family:"DM Mono",monospace;font-weight:500;text-transform:uppercase;letter-spacing:.05em}
+header{display:flex;align-items:center;justify-content:space-between;padding:0 52px;border-bottom:1px solid #d2d1ca}
+.mark{display:flex;align-items:center;gap:16px;font-size:25px;font-weight:650;letter-spacing:-.02em}
+.mark i{width:48px;height:48px;border:1.5px solid #10110f;border-radius:50%;display:grid;place-items:center;font:500 16px "DM Mono",monospace}
+header>span{font-size:16px;color:#656862;text-transform:none;letter-spacing:0}
+main{display:grid;grid-template-columns:1fr 336px;gap:36px;padding:38px 52px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:12px;border:1px solid #d2d1ca;border-radius:99px;padding:11px 18px;font-size:14.5px;color:#656862;white-space:nowrap}
+.pill i,.live i{width:10px;height:10px;border-radius:50%;background:#31825f;box-shadow:0 0 0 5px rgba(49,130,95,.12)}
+h1{font-size:84px;line-height:.97;letter-spacing:-.065em;font-weight:500;margin-top:34px;white-space:nowrap}
+h1 span{color:#81837e}
+.infra{background:#10120f;color:#fff;border-radius:14px;padding:20px;height:372px;box-shadow:0 25px 60px rgba(0,0,0,.17);display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;font-size:12px;color:#9da298;border-bottom:1px solid #2b2f29;padding-bottom:15px}
+.top b{color:#6bd6a1;font-weight:500}
+.node{border:1px solid #393e37;background:#171a16;border-radius:8px;padding:13px 14px}
+.node small{display:block;font-size:10.5px;color:#868c82;margin-bottom:6px}
+.node strong{font-size:16px;font-weight:600}
+.main{margin:20px 34px 0;box-shadow:0 0 0 1px rgba(107,214,161,.18)}
+.line{width:1px;height:22px;background:#41473f;margin:0 auto}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bars{flex:1;display:flex;align-items:end;gap:8px;margin-top:20px;border-bottom:1px solid #353a33}
+.bars i{flex:1;background:linear-gradient(#569f7c,#21382f);border-radius:2px 2px 0 0}
+footer{background:#d7ff63;display:flex;align-items:center;justify-content:space-between;padding:0 52px;font-size:25px;font-weight:600;letter-spacing:-.03em}
+</style></head><body>
+<header><div class="mark"><i>LA</i>Lawal Abdullateef</div><span class="mono">lawal.aathaar.org</span></header>
+<main><div><div class="pill mono"><i></i>Forward deployed · Infrastructure · Software</div><h1>I build and<br>operate <span>technology<br>that holds up.</span></h1></div>
+<div class="infra"><div class="top mono"><span>Platform</span><b>Live</b></div><div class="node main"><small class="mono">Runtime</small><strong>Docker / Coolify</strong></div><div class="line"></div><div class="row"><div class="node"><small class="mono">Learning</small><strong>Moodle</strong></div><div class="node"><small class="mono">Data</small><strong>SQL</strong></div></div><div class="bars"><i style="height:55%"></i><i style="height:72%"></i><i style="height:43%"></i><i style="height:88%"></i><i style="height:65%"></i><i style="height:78%"></i><i style="height:52%"></i><i style="height:91%"></i></div></div></main>
+<footer><span>Forward Deployed Engineer · DevOps &amp; Platform</span><span>↗</span></footer>
+</body></html>
